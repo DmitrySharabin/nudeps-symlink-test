@@ -1,5 +1,5 @@
 export default {
-	dir: "public/nudeps",
-	map: "public/importmap.js",
-	root: "public",
+	dir: "docs/nudeps",
+	map: "docs/importmap.js",
+	root: "docs",
 };
